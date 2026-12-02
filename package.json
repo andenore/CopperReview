@@ -9,6 +9,8 @@
     "build:static": "node scripts/build-static.mjs",
     "test:wasm": "node scripts/check-wasm.mjs",
     "test:body": "node tests/body-wasm.mjs",
-    "build:occt": "node scripts/build-occt.mjs"
+    "build:occt": "node scripts/build-occt.mjs",
+    "sync:render": "node scripts/sync-render.mjs",
+    "check:render": "node scripts/sync-render.mjs --check"
   }
 }

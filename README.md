@@ -73,6 +73,13 @@ make test
 (for `BOARD`) are also accepted; `make help` lists the targets. The compiler is
 fetched on first use and again whenever `.copperscript-version` changes.
 
+The board renderers (`board-look.js`, `view3d.js`, `model3d.js`, `silk-text.js`
+in `copper_review/web/`) belong to CopperScript, whose physical editor draws
+with the same files (`crates/copper-editor/assets/render/` there). Change them
+in CopperScript, move `.copperscript-version` and run `npm run sync:render`;
+`npm run check:render` and the Pages workflow fail when a copy differs from the
+pinned commit.
+
 Or run the commands directly. From this repository:
 
 ```powershell

@@ -59,6 +59,7 @@ jobs:
         working-directory: CopperReview
         run: |
           npm test
+          npm run check:render
           npm run build:wasm
           npm run test:wasm
           npm run test:body
